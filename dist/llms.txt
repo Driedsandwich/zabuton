@@ -1,0 +1,27 @@
+# Zabuton
+
+> A bilingual Japanese and English year-end party game. Guests answer short prompts and guess the author of each anonymous answer on the host screen.
+
+- [Open the game](./)
+- [Offline demo with four fictional guests](./?demo=1)
+- [Prompt pack JSON Schema](./pack.schema.json)
+- [Example prompt pack](./packs/example.json)
+
+## Start and play
+
+Open the base URL on the host display and select “Create room.” Share the displayed QR code or full join URL. Guests use their phones to enter a display name and three short answers. Guests can swap individual prompts. After three guests finish, the host selects “Start game.” Each round lasts up to 20 seconds. Guests choose a candidate and select “Send vote.” The author sits out their own question. The host can advance, skip, or end from the host display. The final screen offers a PNG keepsake to players and a results JSON download to the host.
+
+## URL parameters
+
+- `?join=zabuton-ABCD-<16 lowercase hexadecimal characters>` opens a guest phone for a specific room. Use the exact generated URL. The four-letter code is a visual room identifier.
+- `?demo=1` starts or resumes an offline host room with four bots. A generated demo join URL carries both `join` and `demo=1`. Open it in another tab of the same browser profile and origin.
+- `?pack=<base64url JSON>` starts a new host room with a UTF-8 JSON prompt pack when the host creates the room. Combine with `demo=1` to load the pack into a new demo immediately.
+- `stage=1` is added by the host UI to resume the saved room on reload. Language follows the browser or the language toggle.
+
+## Prompt packs
+
+A pack is an object with `name` (1–80 characters) and `prompts` (4–100 unique objects). Each prompt has nonblank `en` and `ja` strings of up to 160 characters each. Use JSON Schema Draft 2020-12. Paste raw JSON in host Settings and select “Apply pack,” or encode the UTF-8 JSON as unpadded base64url for the `pack` parameter. Guests who already received prompts keep them.
+
+## Results
+
+At the end, the host can download `zabuton-<code>.json` from “Download results JSON.” The root object includes `format: "zabuton-results-v1"`, `roomCode`, `pack`, `answers`, `rounds`, `scores`, and `keepsake`. Answers have stable exported IDs and bilingual prompts. Rounds reference an answer ID and list submitted votes with correctness, elapsed milliseconds, and points. Skipped rounds award zero points. Results are generated from host browser state.

@@ -1,0 +1,11 @@
+{
+  "name": "Winter Table / 冬の食卓",
+  "prompts": [
+    { "en": "What snack would you share on a snow day?", "ja": "雪の日にみんなで食べたいおやつは？" },
+    { "en": "What would you order at a café for penguins?", "ja": "ペンギンのカフェで何を注文する？" },
+    { "en": "What small thing feels like a celebration?", "ja": "小さなお祝い気分になれることは？" },
+    { "en": "What belongs in the coziest corner of a room?", "ja": "部屋のいちばん落ち着く場所に何を置きたい？" },
+    { "en": "What would you name a winter soup?", "ja": "冬のスープに名前をつけるなら？" },
+    { "en": "What would you bring for a day indoors?", "ja": "一日おうちで過ごすなら何を用意する？" }
+  ]
+}
