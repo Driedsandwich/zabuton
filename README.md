@@ -40,7 +40,7 @@ To add the hackathon tracking script before building, put the organizer’s scri
 
 ## Privacy and connections
 
-Names and answers go to the host’s browser. Names and the answers drawn for the game are shown to the room, and the host can download all submitted answers. No application server receives them.
+Names and answers go to the host’s browser. Names and the answers that come up during play are shown to the room, and the host can download all submitted answers. No application server receives them.
 
 The host’s browser stores the current room in localStorage so it can resume at the same URL. It retains the latest game until the host replaces the room or clears site data. Phones store a random reconnect ID for the room and a language preference. The app has no application server or analytics. PeerJS Cloud brokers live WebRTC connections, which can use its bundled ICE configuration for discovery and encrypted relay. Exports are generated and downloaded locally. [PeerJS FAQ](https://peerjs.com/client/faq).
 
