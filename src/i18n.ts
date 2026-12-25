@@ -66,7 +66,7 @@ const messages = {
   displayName: ['Display name', '表示名'],
   placeholder: ['Choose a nickname', 'ニックネームを入力'],
   join: ['Join room', '参加する'],
-  privacy: ['Names and answers stay in participants’ browsers for the game session.', '名前と回答はゲーム中、参加者のブラウザー内に保存されます。'],
+  privacy: ['Your name and answers go to the host’s browser. Names and the answers drawn for the game are shown to the room, and the host can download all answers.', '名前と回答はホストのブラウザーに送られます。名前と出題された回答は部屋の全員に表示され、ホストはすべての回答をダウンロードできます。'],
   invalidLink: ['This room link is incomplete. Scan the QR code on the host screen.', '参加リンクが無効です。ホスト画面のQRコードを読み取ってください。'],
   home: ['Go to Zabuton', 'Zabutonに戻る'],
   demoConnect: ['Open this link in another tab of the demo host’s browser.', 'デモのホスト画面と同じブラウザーの別タブで開いてください。'],
